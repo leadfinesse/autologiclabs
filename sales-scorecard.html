@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sales Scorecard — Auto Logic Labs</title>
+<meta name="description" content="How well does your dealership convert leads? Take the 2-minute Sales Scorecard to score your speed-to-lead, follow-up, database use and reputation — and see where you're leaking deals.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap"><nav class="nav">
+    <a href="index.html" class="brand" aria-label="Auto Logic Labs home"><img class="mark" src="favicon.svg" alt="Auto Logic Labs" width="42" height="42"><span class="word">AUTO LOGIC<small>LABS</small></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="dealerships.html">For Dealerships</a>
+      <a href="brokers.html">For Brokers</a>
+      <div class="has-drop"><a>Services</a><div class="drop">
+        <a href="database-reactivation.html">Database Reactivation</a>
+        <a href="speed-to-lead.html">Speed to Lead</a>
+        <a href="48-hour-follow-up.html">48-Hour Follow-Up</a>
+        <a href="reputation-management.html">Reputation Management</a>
+        <a href="voice-ai-receptionist.html">Voice AI Receptionist</a>
+      </div></div>
+      <a href="pricing.html">Pricing</a>
+      <div class="has-drop"><a>Tools</a><div class="drop">
+        <a href="revenue-calculator.html">Revenue Calculator</a>
+        <a href="sales-scorecard.html" class="active">Sales Scorecard</a>
+        <a href="aftersales-scorecard.html">Aftersales Scorecard</a>
+      </div></div>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Demo</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav></div>
+</header>
+
+<section class="page-hero dark glow-tl grid-mask">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Tools / Sales Scorecard</div>
+    <span class="eyebrow">2 minutes, brutally honest</span>
+    <h1>How well does your dealership <span class="grad-text">convert leads?</span></h1>
+    <p class="lead">Answer five quick questions about how you handle enquiries today. You'll get a score out of 100 and a clear read on where you're leaking deals.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap-narrow">
+    <div id="scorecard" class="reveal">
+      <div class="quiz-q">
+        <div class="qt">1. How fast do you reply to a new web enquiry, on average?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q1" value="4"> Within a few minutes, any time of day</label>
+          <label class="opt"><input type="radio" name="q1" value="3"> Usually within the hour during opening times</label>
+          <label class="opt"><input type="radio" name="q1" value="2"> Same day, when someone gets to it</label>
+          <label class="opt"><input type="radio" name="q1" value="1"> Honestly? Often the next day or not at all</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <div class="qt">2. What happens after the first contact if they don't reply?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q2" value="4"> A structured multi-day follow-up sequence runs automatically</label>
+          <label class="opt"><input type="radio" name="q2" value="3"> A rep chases a few times if they remember</label>
+          <label class="opt"><input type="radio" name="q2" value="2"> Usually one follow-up, then it stops</label>
+          <label class="opt"><input type="radio" name="q2" value="1"> Nothing — we move on to the next lead</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <div class="qt">3. What do you do with old, dormant leads in your CRM?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q3" value="4"> We run regular reactivation campaigns</label>
+          <label class="opt"><input type="radio" name="q3" value="3"> We dip into them occasionally</label>
+          <label class="opt"><input type="radio" name="q3" value="2"> Rarely — there's no time</label>
+          <label class="opt"><input type="radio" name="q3" value="1"> They just sit there untouched</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <div class="qt">4. How do you handle reviews?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q4" value="4"> Every happy customer is asked automatically; we reply to all reviews</label>
+          <label class="opt"><input type="radio" name="q4" value="3"> We ask when we remember and reply to most</label>
+          <label class="opt"><input type="radio" name="q4" value="2"> Only occasionally</label>
+          <label class="opt"><input type="radio" name="q4" value="1"> We don't really manage reviews</label>
+        </div>
+      </div>
+      <div class="quiz-q">
+        <div class="qt">5. What happens to calls you can't answer (evenings, weekends, rush)?</div>
+        <div class="opts">
+          <label class="opt"><input type="radio" name="q5" value="4"> Every call is answered or captured 24/7</label>
+          <label class="opt"><input type="radio" name="q5" value="3"> Voicemail, and we call back promptly</label>
+          <label class="opt"><input type="radio" name="q5" value="2"> Voicemail, and we get to it eventually</label>
+          <label class="opt"><input type="radio" name="q5" value="1"> Missed calls are just lost</label>
+        </div>
+      </div>
+
+      <button id="sc-submit" class="btn btn-primary" style="width:100%">Get my score
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+
+      <div id="sc-result" class="tool-result" style="display:none;margin-top:24px">
+        <div class="sub">Your lead-conversion score</div>
+        <div class="big" id="sc-score">—</div>
+        <p id="sc-verdict" style="color:rgba(255,255,255,.8);max-width:540px;margin:14px auto 0;font-size:15px"></p>
+        <a href="contact.html" class="btn btn-primary" style="margin-top:22px">Fix the gaps — book a demo</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><img class="mark" src="favicon.svg" alt="" width="42" height="42"><span class="word">AUTO LOGIC<small>LABS</small></span></a>
+        <p>AI purpose-built for the automotive industry. Helping UK dealerships and brokers sell more from the data they already have.</p>
+      </div>
+      <div class="foot-col"><h5>The Ignition Suite</h5>
+        <a href="database-reactivation.html">Database Reactivation</a>
+        <a href="speed-to-lead.html">Speed to Lead</a>
+        <a href="48-hour-follow-up.html">48-Hour Follow-Up</a>
+        <a href="reputation-management.html">Reputation Management</a>
+        <a href="voice-ai-receptionist.html">Voice AI Receptionist</a>
+      </div>
+      <div class="foot-col"><h5>Solutions</h5>
+        <a href="dealerships.html">For Dealerships</a>
+        <a href="brokers.html">For Brokers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="revenue-calculator.html">Revenue Calculator</a>
+      </div>
+      <div class="foot-col"><h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:hello@autologiclabs.com">hello@autologiclabs.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span class="yr"></span> Auto Logic Labs. All rights reserved.</span>
+      <span class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><a href="gdpr.html">Data &amp; GDPR</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Revenue Calculator — Auto Logic Labs</title>
+<meta name="description" content="See how much revenue is hiding in your CRM. Enter a few numbers about your leads and database and estimate the appointments and revenue the Ignition Suite could recover.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://api.fontshare.com">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=general-sans@400,500,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap"><nav class="nav">
+    <a href="index.html" class="brand" aria-label="Auto Logic Labs home"><img class="mark" src="favicon.svg" alt="Auto Logic Labs" width="42" height="42"><span class="word">AUTO LOGIC<small>LABS</small></span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="dealerships.html">For Dealerships</a>
+      <a href="brokers.html">For Brokers</a>
+      <div class="has-drop"><a>Services</a><div class="drop">
+        <a href="database-reactivation.html">Database Reactivation</a>
+        <a href="speed-to-lead.html">Speed to Lead</a>
+        <a href="48-hour-follow-up.html">48-Hour Follow-Up</a>
+        <a href="reputation-management.html">Reputation Management</a>
+        <a href="voice-ai-receptionist.html">Voice AI Receptionist</a>
+      </div></div>
+      <a href="pricing.html">Pricing</a>
+      <div class="has-drop"><a>Tools</a><div class="drop">
+        <a href="revenue-calculator.html" class="active">Revenue Calculator</a>
+        <a href="sales-scorecard.html">Sales Scorecard</a>
+        <a href="aftersales-scorecard.html">Aftersales Scorecard</a>
+      </div></div>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary btn-sm">Book a Demo</a>
+      <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav></div>
+</header>
+
+<section class="page-hero dark glow-tl grid-mask">
+  <div class="wrap">
+    <div class="breadcrumb"><a href="index.html">Home</a> / Tools / Revenue Calculator</div>
+    <span class="eyebrow">The revenue hiding in your CRM</span>
+    <h1>See what your unworked leads <span class="grad-text">could be worth.</span></h1>
+    <p class="lead">Enter a few numbers about your leads and database below. We'll estimate the extra appointments and revenue the Ignition Suite could recover — from data you already have.</p>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="tool-card reveal">
+      <form id="revcalc" onsubmit="return false">
+        <div class="tool-row">
+          <label for="rc-enquiries">New enquiries per month</label>
+          <input id="rc-enquiries" type="number" min="0" value="200">
+        </div>
+        <div class="tool-row">
+          <label for="rc-db">Size of your dormant database (old leads)</label>
+          <input id="rc-db" type="number" min="0" value="4000">
+        </div>
+        <div class="tool-row">
+          <label for="rc-gross">Average gross profit per car sold (£)</label>
+          <input id="rc-gross" type="number" min="0" value="1500">
+        </div>
+      </form>
+
+      <div class="tool-result">
+        <div class="sub">Estimated extra revenue per year</div>
+        <div class="big" id="rc-revenue">£0</div>
+        <div class="row2">
+          <div><div class="n" id="rc-appts">0</div><div class="l">extra appointments / month</div></div>
+          <div><div class="n" id="rc-dormant">£0</div><div class="l">extra revenue / month</div></div>
+        </div>
+      </div>
+
+      <p class="form-note" style="color:#9aa49a;margin-top:16px">Illustrative estimate using conservative industry assumptions (recovered appointments from faster response &amp; sustained follow-up, ~5% annual database reactivation, 30% close rate). Your real numbers are confirmed in a demo.</p>
+      <a href="contact.html" class="btn btn-primary" style="width:100%;margin-top:18px">Book a demo to action this
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <a href="index.html" class="brand"><img class="mark" src="favicon.svg" alt="" width="42" height="42"><span class="word">AUTO LOGIC<small>LABS</small></span></a>
+        <p>AI purpose-built for the automotive industry. Helping UK dealerships and brokers sell more from the data they already have.</p>
+      </div>
+      <div class="foot-col"><h5>The Ignition Suite</h5>
+        <a href="database-reactivation.html">Database Reactivation</a>
+        <a href="speed-to-lead.html">Speed to Lead</a>
+        <a href="48-hour-follow-up.html">48-Hour Follow-Up</a>
+        <a href="reputation-management.html">Reputation Management</a>
+        <a href="voice-ai-receptionist.html">Voice AI Receptionist</a>
+      </div>
+      <div class="foot-col"><h5>Solutions</h5>
+        <a href="dealerships.html">For Dealerships</a>
+        <a href="brokers.html">For Brokers</a>
+        <a href="pricing.html">Pricing</a>
+        <a href="revenue-calculator.html">Revenue Calculator</a>
+      </div>
+      <div class="foot-col"><h5>Company</h5>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+        <a href="mailto:hello@autologiclabs.com">hello@autologiclabs.com</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span class="yr"></span> Auto Logic Labs. All rights reserved.</span>
+      <span class="legal"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="cookies.html">Cookies</a><a href="gdpr.html">Data &amp; GDPR</a></span>
+    </div>
+  </div>
+</footer>
+<script src="assets/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <defs>
+    <linearGradient id="alg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#86C940"/>
+      <stop offset="0.55" stop-color="#3FA847"/>
+      <stop offset="1" stop-color="#2A8C40"/>
+    </linearGradient>
+  </defs>
+  <g fill="none" stroke="url(#alg)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- gear ring -->
+    <circle cx="60" cy="64" r="50" stroke-width="6"/>
+    <!-- gear teeth (left side) -->
+    <g fill="url(#alg)" stroke="none">
+      <g transform="rotate(0 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+      <g transform="rotate(-36 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+      <g transform="rotate(-72 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+      <g transform="rotate(-108 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+      <g transform="rotate(-144 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+      <g transform="rotate(-180 60 64)"><rect x="53" y="2" width="14" height="16" rx="3"/></g>
+    </g>
+    <!-- brain hemisphere -->
+    <path d="M66 30 C 44 30, 30 45, 30 63 C 30 82, 45 98, 66 98 Z"/>
+    <path d="M48 44 C 58 50, 49 57, 58 63" stroke-width="4"/>
+    <path d="M43 72 C 53 76, 46 84, 57 88" stroke-width="4"/>
+    <!-- circuit traces -->
+    <path d="M66 44 H92 V34 H103" stroke-width="4"/>
+    <path d="M66 56 H110" stroke-width="4"/>
+    <path d="M66 72 H98 V84 H107" stroke-width="4"/>
+    <path d="M66 87 H87 V99 H99" stroke-width="4"/>
+    <!-- nodes -->
+    <circle cx="108" cy="34" r="4.5"/>
+    <circle cx="115" cy="56" r="4.5"/>
+    <circle cx="112" cy="84" r="4.5"/>
+    <circle cx="104" cy="99" r="4.5"/>
+    <g fill="url(#alg)" stroke="none">
+      <circle cx="66" cy="44" r="3"/>
+      <circle cx="66" cy="56" r="3"/>
+      <circle cx="66" cy="72" r="3"/>
+      <circle cx="66" cy="87" r="3"/>
+    </g>
+  </g>
+</svg>
